@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.4.2 — 2026-12-06
+
+- Removed duplicate `oembed_cache` and `wp_global_styles` entries from the list of post types left out of URL detection. Both were listed twice; nothing changes in which URLs are found. Thanks to @thisismyurl, who spotted it in #1.
+- Tested with WordPress 7.2.
+
 ## 2.4.1 — 2026-11-17
 
 - Fixed: the `get-history` ability now returns scans newest first, as its description says. Since 2.3.7 it returned them oldest first, so an agent reading the first entry got the oldest scan instead of the latest.

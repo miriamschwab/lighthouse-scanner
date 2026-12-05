@@ -3,7 +3,7 @@
  * Plugin Name:       Lighthouse Scanner
  * Plugin URI:        https://miriamschwab.me/plugins/lighthouse-scanner
  * Description:       Run PageSpeed Insights scans across your site. Tracks history, alerts on regressions, and copies reports for AI-assisted fixes. Exposes a REST API (lighthouse-scanner/v1) for AI agent integration.
- * Version:           2.4.1
+ * Version:           2.4.2
  * Author:            Miriam Schwab
  * Author URI:        https://miriamschwab.me
  * License:           GPL-2.0-or-later
@@ -27,7 +27,7 @@ add_action(
 	}
 );
 
-define( 'LHSC_VERSION', '2.4.1' );
+define( 'LHSC_VERSION', '2.4.2' );
 define( 'LHSC_FILE', __FILE__ );
 define( 'LHSC_DIR', plugin_dir_path( __FILE__ ) );
 define( 'LHSC_URL', plugin_dir_url( __FILE__ ) );
@@ -582,8 +582,6 @@ function lhsc_get_site_urls() {
 		// Other common plugin internals.
 		'acf-field-group',
 		'acf-field',
-		'oembed_cache',
-		'wp_global_styles',
 	);
 
 	$cpts = get_post_types( array( 'public' => true ), 'objects' );
